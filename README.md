@@ -281,3 +281,41 @@ For questions or issues:
 ---
 
 **Built with**: Python, FastAPI, LangChain, LangGraph, PostgreSQL, Redis, Docker
+
+
+**LinkedIn post:**
+
+🎉 Thrilled to announce: Ranked 7th out of 3,400+ developers in the 3SVK National Cloud & AI Innovation Challenge Season 2! 🚀
+
+I competed in Track C: Intelligent Document Synthesis & Analysis Agent and built a production-ready, multi-agent AI system that transforms unstructured documents into validated business intelligence.
+
+🔧 What I Built:
+
+Multi-Agent Architecture:
+
+🤖 Extractor Agent: Intelligent entity extraction & document structure parsing
+🧠 Synthesis Agent: Cross-document analysis & automated report generation
+🔄 Coordinated workflow using LangGraph & LangChain
+Real-World Integration:
+
+📚 Live data ingestion from arXiv API (research papers) & SEC EDGAR (financial filings)
+📄 Support for PDF, DOCX, HTML, and TXT documents
+⚡ Asynchronous processing for scalable document handling
+Production-Ready Stack:
+
+🐍 FastAPI backend with 11 RESTful endpoints
+🗄️ PostgreSQL with pgvector for semantic search
+🔴 Redis for background job processing
+🐳 Fully containerized with Docker Compose
+Data Integrity & Compliance:
+
+✅ Complete audit trail and lineage tracking
+🔍 Automated validation pipelines
+📊 Cross-document verification to eliminate hallucinations
+💡 Key Achievement: Built an enterprise-grade system under competition constraints that handles concurrent document processing while maintaining 100% data integrity—demonstrating that AI agents can be both powerful and trustworthy.
+
+Huge thanks to 3SVK Ecosystem Platform for organizing this challenging competition and pushing the boundaries of what's possible with AI agents!
+
+🔗 GitHub: https://github.com/Bhuvaneshwari244/3SVK-Convergence-Season-2-AI-Agent-Track-
+
+#ArtificialIntelligence #MultiAgentSystems #LangGraph #LangChain #FastAPI #Python #Docker #CloudComputing #AIInnovation #3SVK #Unstop #MachineLearning #SoftwareEngineering #DataScience #TechInnovation
